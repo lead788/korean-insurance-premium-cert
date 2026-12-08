@@ -1,6 +1,6 @@
 {
   "name": "korean-insurance-premium-cert",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "건강·연금보험료 납부 현황, 사업장 사회보험료, 건강검진 결과를 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean insurance premium payment, workplace charge and health checkup records.",
   "keywords": [
     "korean",
