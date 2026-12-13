@@ -42,7 +42,7 @@ export interface RequestNhisPaymentCertificateInput {
 	monthFrom?: string;
 	/** 조회 종료 월 1~12. 없으면 12 */
 	monthTo?: string;
-	/** 발급 용도. payment(납부확인용, 기본)·year_end(연말정산용)· chool(학교제출용)·income_tax(종합소득세신고용) */
+	/** 발급 용도. payment(납부확인용, 기본)·year_end(연말정산용)· school(학교제출용)·income_tax(종합소득세신고용) */
 	purpose?: string;
 	/** 국문(ko, 기본) 또는 영문(en) */
 	language?: string;
@@ -52,7 +52,7 @@ export interface RequestNhisPaymentCertificateInput {
 	workplace?: string;
 	/** pdf(기본) 또는 both. both 는 문서와 조회 요약을 함께 준다 */
 	format?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 per onal */
+	/** 사업자 구분. corporate(법인)는 없으면 personal */
 	business_type?: string;
 }
 /** 건강보험료 납부확인서 조회 요청 */
@@ -120,7 +120,7 @@ export interface RequestNhisBundleInput {
 	monthFrom?: string;
 	/** 조회 종료 월 1~12. 없으면 12 */
 	monthTo?: string;
-	/** 발급 용도. payment(납부확인용, 기본)·year_end(연말정산용)· chool(학교제출용)·income_tax(종합소득세신고용) */
+	/** 발급 용도. payment(납부확인용, 기본)·year_end(연말정산용)· school(학교제출용)·income_tax(종합소득세신고용) */
 	purpose?: string;
 	/** 국문(ko, 기본) 또는 영문(en) */
 	language?: string;
@@ -130,7 +130,7 @@ export interface RequestNhisBundleInput {
 	workplace?: string;
 	/** pdf(기본) 또는 both. both 는 문서와 조회 요약을 함께 준다 */
 	format?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 per onal */
+	/** 사업자 구분. corporate(법인)는 없으면 personal */
 	business_type?: string;
 }
 /** 건강보험 통합조회· 조회 요청 */
