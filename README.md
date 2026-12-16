@@ -173,7 +173,7 @@ console.log(result);
 | `insurance` | string | 선택 / Optional | all(건강·장기요양, 기본)·health(건강만)·longterm(장기요양만) | all (health and long-term care, default) · health (health only) · longterm (long-term care only) |
 | `workplace` | string | 선택 / Optional | 발급할 사업장. 사업장명·사업장관리번호·1부터 시작하는 순번. 없으면 첫 번째 | Workplace to issue for. Workplace name, workplace management number, or a 1-based sequence number. The first one if omitted |
 | `format` | string | 선택 / Optional | pdf(기본) 또는 both. both 는 문서와 조회 요약을 함께 준다 | pdf (default) or both. both returns the document together with a lookup summary |
-| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 없으면 personal | Business type. For corporate, personal if absent |
+| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal | Business type. corporate requires a joint certificate; personal works with simple authentication or a joint certificate. Defaults to personal. |
 
 **응답 샘플 / Sample response** — 값은 개발가이드의 가상 예시이며 개인정보·인증키 모양은 가렸습니다. 실제 값은 조회 대상과 계정에 따라 다릅니다. / Values are fictional examples from the developer guide; personal data and keys are masked. Real values depend on the target and your account.
 
@@ -477,7 +477,7 @@ console.log(result);
 | `insurance` | string | 선택 / Optional | all(건강·장기요양, 기본)·health(건강만)·longterm(장기요양만) | all (health and long-term care, default) · health (health only) · longterm (long-term care only) |
 | `workplace` | string | 선택 / Optional | 발급할 사업장. 사업장명·사업장관리번호·1부터 시작하는 순번. 없으면 첫 번째 | Workplace to issue for. Workplace name, workplace management number, or a 1-based sequence number. The first one if omitted |
 | `format` | string | 선택 / Optional | pdf(기본) 또는 both. both 는 문서와 조회 요약을 함께 준다 | pdf (default) or both. both returns the document together with a lookup summary |
-| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 없으면 personal | Business type. For corporate, personal if absent |
+| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal | Business type. corporate requires a joint certificate; personal works with simple authentication or a joint certificate. Defaults to personal. |
 
 **응답 샘플 / Sample response** — 값은 개발가이드의 가상 예시이며 개인정보·인증키 모양은 가렸습니다. 실제 값은 조회 대상과 계정에 따라 다릅니다. / Values are fictional examples from the developer guide; personal data and keys are masked. Real values depend on the target and your account.
 

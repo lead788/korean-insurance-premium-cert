@@ -52,7 +52,7 @@ export interface RequestNhisPaymentCertificateInput {
 	workplace?: string;
 	/** pdf(기본) 또는 both. both 는 문서와 조회 요약을 함께 준다 */
 	format?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 personal */
+	/** 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal */
 	business_type?: string;
 }
 /** 건강보험료 납부확인서 조회 요청 */
@@ -130,7 +130,7 @@ export interface RequestNhisBundleInput {
 	workplace?: string;
 	/** pdf(기본) 또는 both. both 는 문서와 조회 요약을 함께 준다 */
 	format?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 personal */
+	/** 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal */
 	business_type?: string;
 }
 /** 건강보험 통합조회· 조회 요청 */
